@@ -29,7 +29,20 @@ for idx, cat in enumerate(categories):
         X.append(data)
         Y.append(label)
 ```
+3) Modeling CNN (Activation Function: relu, softmax / Overfit Prevention: dropout)
+Using Relu, Softmax
+```ruby
+from keras.models import Sequential
+from keras.layers import MaxPooling2D
+from keras.layers import Conv2D
+from keras.layers import Activation, Dropout, Flatten, Dense
 
+model = Sequential()
+model.add(Conv2D(32, (3, 3), input_shape=train_X.shape[1:], padding='same'))
+model.add(Activation('relu'))
+model.add(MaxPooling2D(pool_size=(2, 2)))
+model.add(Dropout(0.25))
+```
 <hr>
 
 # Item-based Recommendation
