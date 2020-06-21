@@ -29,8 +29,9 @@ for idx, cat in enumerate(categories):
         X.append(data)
         Y.append(label)
 ```
-3) Modeling CNN (Activation Function: relu, softmax / Overfit Prevention: dropout)
-Using Relu, Softmax
+3) Modeling CNN
+(Activation Function: relu, softmax / Overfit Prevention: dropout)
+using keras Library
 ```ruby
 from keras.models import Sequential
 from keras.layers import MaxPooling2D
