@@ -48,6 +48,7 @@ If you click light button in closet screen, change to closet layout.
 ![calendar, weather layout](https://user-images.githubusercontent.com/44634594/85227902-1ce35a80-b41b-11ea-8f6e-9d80a6a8ee1b.PNG)
 * Calendar layout   
 You can save and check your schedule.   
+Used [material calendar view](https://github.com/prolificinteractive/material-calendarview)
 * Weather layout   
 Based on the current location, the weather appears every three hours.   
 Used [openWeatherMap API](https://openweathermap.org/api/one-call-api?gclid=Cj0KCQjwirz3BRD_ARIsAImf7LMiCxhiM6RSuod60nLhoSIREYY1B9IiQVmqLGJ76KcMcwyvSoQeOFMaAkM3EALw_wcB)
