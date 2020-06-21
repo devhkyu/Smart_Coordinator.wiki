@@ -7,6 +7,27 @@
 
 ### 2. Situation Classification: CNN Model
 ![](http://thumb1.photo.cloud.naver.com/3472428849569028905?type=m3&setidc=2&filelink=GUdp6eTcJbZlL9H6l/nGkPIEx5WzFxWM+JDPQB5QkUTgKUxIiQdAhDFHlBgx8oAPHpzrs1OI/YxDQzg/pfKSDwk=&authtoken=j/m7DC9pUhSC9OWou+7gYQI=)
+1) Image Classification using CNN
+2) Labeling images by categories
+`` for idx, cat in enumerate(categories):
+    # labeling
+    label = [0 for i in range(num_cat)]
+    label[idx] = 1
+    # image directory
+    image_dir = lookbook + "/" + cat
+    files = glob.glob(image_dir+"/*.jpg")
+    print(len(files))
+    for i, f in enumerate(files):
+        # img -> rgb
+        img = Image.open(f)
+        img = img.convert("RGB")
+        img = img.resize((image_w, image_h))
+
+        # transform to numpy array
+        data = np.asarray(img)
+        X.append(data)
+        Y.append(label)``
+
 <hr>
 
 # Item-based Recommendation
