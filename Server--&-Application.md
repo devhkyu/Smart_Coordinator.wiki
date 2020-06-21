@@ -36,9 +36,9 @@ This is smart coordinator application.
 
 ## Main Layout
 ![main layout](https://user-images.githubusercontent.com/44634594/85227894-10f79880-b41b-11ea-8417-0600479d502f.PNG)
-* Start screen
+* Start screen   
 Moving GIF image used [Glide](https://github.com/bumptech/glide)
-* Closet scren
+* Closet scren   
 If you click light button in closet screen, change to closet layout.
 
 ## Closet Layout
