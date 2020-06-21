@@ -9,7 +9,7 @@
 ![](http://thumb1.photo.cloud.naver.com/3472428849569028905?type=m3&setidc=2&filelink=GUdp6eTcJbZlL9H6l/nGkPIEx5WzFxWM+JDPQB5QkUTgKUxIiQdAhDFHlBgx8oAPHpzrs1OI/YxDQzg/pfKSDwk=&authtoken=j/m7DC9pUhSC9OWou+7gYQI=)
 1) Image Classification using CNN
 2) Labeling images by categories
-```
+```ruby
 for idx, cat in enumerate(categories):
     # labeling
     label = [0 for i in range(num_cat)]
