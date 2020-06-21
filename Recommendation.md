@@ -1,12 +1,12 @@
 # Situation Recommendation
 ### 1. Image Preprocessing
-![](http://thumb2.photo.cloud.naver.com/3472428849569028904?type=m3&setidc=2&filelink=GUdp6eTcJbZlL9H6l/nGkKPREsOPpfDFncEIPOBtHVXgKUxIiQdAhDFHlBgx8oAPsj7tpABsbzIm0QAYkg9LGQk=&authtoken=l5q0cAsiNxvsfHP8E7Q+RQI=)
+![](http://thumb1.photo.cloud.naver.com/3472428852856420136?type=m3&setidc=2&filelink=GUdp6eTcJbZlL9H6l/nGkAO3w5bdvoJEQDQimLET5BZ8wMjkaycCI33VdeUY7rfBwBkwjB6eX3bf3Hg236RAcAk=&authtoken=ETvB7185zJiiw2OqzW/mKAI=)
 1) Get clothes in images using Mask R CNN.
 2) Resize masked clothes for CNN.
 3) Combine top(shirts) and bottom(pants) in one (64, 128) image. 
 
 ### 2. Situation Classification: CNN Model
-![](http://thumb1.photo.cloud.naver.com/3472428849569028905?type=m3&setidc=2&filelink=GUdp6eTcJbZlL9H6l/nGkPIEx5WzFxWM+JDPQB5QkUTgKUxIiQdAhDFHlBgx8oAPHpzrs1OI/YxDQzg/pfKSDwk=&authtoken=j/m7DC9pUhSC9OWou+7gYQI=)
+![](http://thumb2.photo.cloud.naver.com/3472428852856122664?type=m3&setidc=2&filelink=GUdp6eTcJbZlL9H6l/nGkNRWcKLexRsjXSp3oMvr4njHM0wV53RjX2bqJtjEhvCuMcJDgf6nBwxD+gcuSD1CMwk=&authtoken=1ehV4g+7tNRG3hSqqBaI4gI=)
 1) Image Classification using CNN.
 2) Labeling images by categories.
 ```ruby
