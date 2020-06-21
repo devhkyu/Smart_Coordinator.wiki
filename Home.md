@@ -34,7 +34,7 @@ And people worry about what to wear every morning.
 
 <h3> Members </h3>
 
-Gachon Univ. Department of Software.
+**Gachon Univ.** Department of Software
 
 ![](https://user-images.githubusercontent.com/44631043/85229911-9719dc00-b427-11ea-9aa2-b3fe648d8598.PNG)
 
