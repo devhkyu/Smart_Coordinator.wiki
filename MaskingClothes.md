@@ -2,12 +2,11 @@
 `MaskingClothes` is an `OpenAPI` that masks images and classifies upper, lower, whole items using Mask-RCNN(matterport).
 
 Installation
-------------
+----------------
 ![python](https://img.shields.io/badge/Python-3.7.3%2B-blue.svg)
 ![tensorflow](https://img.shields.io/badge/Tensorflow-1.14.0%2B-blue.svg)
 ![keras](https://img.shields.io/badge/Keras-2.3.0%2B-blue.svg)
 
-### Python Modules
 If you want to run this code, you should install `below modules`.
 ```
 pip install tensorflow==1.14.0
@@ -16,7 +15,58 @@ pip install "numpy<1.17"
 pip install pillow, cv2
 ```
 
-### Source Files
+Training
+-------------------
+this is training
+
+<h3>Source Files</h3>
+
+<h4><a href="https://www.kaggle.com/c/imaterialist-fashion-2019-FGVC6/data">iMaterialist Fashion 2019 at FGVC6</a></h4>
+
+```
+train.csv   // Labeled training images
+train.zip   // Training image set
+test.zip   // Testing image set
+label_description.json   // Metadata for image label
+```
+
+<h4>Image Crawling (We cannot provide this)</h4>
+
+```
+Camscon (https://camscon.kr/)
+FashionGio (http://www.fashiongio.com/)
+Sn@pp (http://zine.istyle24.com/)
+Musinsa (https://www.musinsa.com/)
+Instagram (http://instagram.com/)
+Google Image Search (http://google.com/)
+```
+
+<h4><a href="https://github.com/matterport/Mask_RCNN">Mask RCNN</a></h4>
+
+```
+You should fix code at Mask_RCNN/mrcnn/model.py line 2191:
+```
+```
+  # Add metrics for losses
+  for name in loss_names:
+      self.keras_model.metrics_tensors = []   # You should add this code
+      if name in self.keras_model.metrics_names:
+          continue
+      layer = self.keras_model.get_layer(name)
+      self.keras_model.metrics_names.append(name)
+      loss = (
+          tf.reduce_mean(layer.output, keepdims=True)
+          * self.config.LOSS_WEIGHTS.get(name, 1.))
+      self.keras_model.metrics_tensors.append(loss)
+```
+
+Masking
+--------------
+If you just want to mask image, Download <a href="https://github.com/ChoiHyungKyu/MaskingClothes">MaskingClothes</a>.
+
+
+<h3>Source Files</h3>
+
 ```
 MaskingClothes/Source/label_descriptions.json   // Fashion Category
 MaskingClothes/Source/mask_rcnn_fashion_0006.h5   // Weight File (Smart_Coordinator)
@@ -24,8 +74,8 @@ MaskingClothes/Source/mask_rcnn_fashion_0006.h5   // Weight File (Smart_Coordina
 You can download source files(226.8Mb) at `http://naver.me/xLvqecht` <br>
 If you can't download, please contact `fab@kakao.com` `(Hyungkyu Choi)`
 
-Param & Return Values
----------
+<h3>Param & Return Values</h3>
+
 ```
 def __init__(self, img_size=None, threshold=None, gpu_count=None, images_per_gpu=None):
     ...
@@ -48,10 +98,10 @@ def run(self, IMG_DIR):
     - complete = Whether model detects items well
 ```
 
-Usage with Example code
-------------
+<h3>How to use</h3>
 
-### Example 1: Masking complete sets
+<h4>Example 1: Masking complete sets</h4>
+
 ```
 import mask_clothes
 model = mask_clothes.Model(img_size=512, threshold=0.7, gpu_count=1, images_per_gpu=1)
@@ -67,7 +117,8 @@ for x in range(1, 20):
 
 ![ex1](https://user-images.githubusercontent.com/44195740/82737650-7cdbd800-9d6d-11ea-935c-f0a10b9737c6.png)
 
-### Example 2: Displaying masked images
+<h4>Example 2: Displaying masked images</h4>
+
 ```
 import mask_clothes
 model = mask_clothes.Model(img_size=512, threshold=0.7, gpu_count=1, images_per_gpu=1)
