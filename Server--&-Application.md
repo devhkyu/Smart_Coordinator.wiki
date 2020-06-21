@@ -2,6 +2,7 @@
 This is how to set python flask server.
 
 ### Download   
+![python](https://img.shields.io/badge/Python-3.7.3%2B-green.svg)   
 Download python at <http://www.python.org/downloads> 
 
 ### Install python flask   
