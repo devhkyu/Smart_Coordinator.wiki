@@ -36,9 +36,12 @@ This is smart coordinator application.
 
 ## Main Layout
 ![main layout](https://user-images.githubusercontent.com/44634594/85227894-10f79880-b41b-11ea-8417-0600479d502f.PNG)
+If you click light button in closet screen, change to closet layout.
 
 ## Closet Layout
 ![closet layout](https://user-images.githubusercontent.com/44634594/85227897-17861000-b41b-11ea-97af-b83bbe830eae.PNG)
+* If you click camera button, you can take a picture.
+* If you click album button, you can upload image.
 
 ## Calendar / Weather Layout
 ![calendar, weather layout](https://user-images.githubusercontent.com/44634594/85227902-1ce35a80-b41b-11ea-8f6e-9d80a6a8ee1b.PNG)
