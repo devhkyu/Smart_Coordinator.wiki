@@ -30,7 +30,7 @@ test.zip   // Testing image set
 label_description.json   // Metadata for image label
 ```
 
-<h4>Image Crawling (We cannot provide this)</h4>
+<h4>Crawled images (We cannot provide this)</h4>
 
 ```
 Camscon (https://camscon.kr/)
@@ -46,7 +46,7 @@ Google Image Search (http://google.com/)
 ```
 You should fix code at Mask_RCNN/mrcnn/model.py line 2191:
 ```
-```
+```ruby
   # Add metrics for losses
   for name in loss_names:
       self.keras_model.metrics_tensors = []   # You should add this code
@@ -76,7 +76,7 @@ If you can't download, please contact `fab@kakao.com` `(Hyungkyu Choi)`
 
 <h3>Param & Return Values</h3>
 
-```
+```ruby
 def __init__(self, img_size=None, threshold=None, gpu_count=None, images_per_gpu=None):
     ...
     
@@ -85,7 +85,7 @@ def __init__(self, img_size=None, threshold=None, gpu_count=None, images_per_gpu
     - gpu_count(default: 1)
     - images_per_gpu(default: 1)
 ```
-```
+```ruby
 def run(self, IMG_DIR):
     ...
     return img, masked_image, label_type, label, score, complete
@@ -102,7 +102,7 @@ def run(self, IMG_DIR):
 
 <h4>Example 1: Masking complete sets</h4>
 
-```
+```ruby
 import mask_clothes
 model = mask_clothes.Model(img_size=512, threshold=0.7, gpu_count=1, images_per_gpu=1)
 ROOT_DIR = 'Result/'
@@ -119,7 +119,7 @@ for x in range(1, 20):
 
 <h4>Example 2: Displaying masked images</h4>
 
-```
+```ruby
 import mask_clothes
 model = mask_clothes.Model(img_size=512, threshold=0.7, gpu_count=1, images_per_gpu=1)
 
