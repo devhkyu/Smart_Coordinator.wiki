@@ -40,9 +40,9 @@ If you click light button in closet screen, change to closet layout.
 
 ## Closet Layout
 ![closet layout](https://user-images.githubusercontent.com/44634594/85227897-17861000-b41b-11ea-97af-b83bbe830eae.PNG)
-If you click camera or album button, you can upload image.   
+* If you click camera or album button, you can upload image.   
 **Masked images** appear in the application.   
-If clothes are clicked, recommend clothes that match them.
+* If clothes are clicked, recommend clothes that match them.
 
 ## Calendar / Weather Layout
 ![calendar, weather layout](https://user-images.githubusercontent.com/44634594/85227902-1ce35a80-b41b-11ea-8f6e-9d80a6a8ee1b.PNG)
