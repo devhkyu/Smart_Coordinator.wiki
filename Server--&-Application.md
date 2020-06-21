@@ -13,7 +13,7 @@ Download python at <http://www.python.org/downloads>
 
 
 1. Install python flask `pip install flask`
-
+![install flask](https://user-images.githubusercontent.com/44634594/85227344-d2acaa00-b417-11ea-8168-ab0f78c9be21.PNG)
 
 
 <hr>
