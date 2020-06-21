@@ -1,6 +1,10 @@
 # <a href="https://github.com/ChoiHyungKyu/MaskingClothes">MaskingClothes</a>
 `MaskingClothes` is an `OpenAPI` that masks images and classifies upper, lower, whole items using Mask-RCNN(matterport).
 
+Data Flow
+------------
+![dataflow](https://user-images.githubusercontent.com/44195740/85226796-55cc0100-b414-11ea-9347-a20c48737b60.png)
+
 Installation
 ----------------
 ![python](https://img.shields.io/badge/Python-3.7.3%2B-blue.svg)
@@ -15,8 +19,9 @@ pip install "numpy<1.17"
 pip install pillow, cv2
 ```
 
-Training
+Mask RCNN(Training)
 -------------------
+![maskrcnn](https://user-images.githubusercontent.com/44195740/85226795-54023d80-b414-11ea-9dc9-c21d0414fcf1.png)
 this is training
 
 <h3>Source Files</h3>
@@ -60,7 +65,44 @@ You should fix code at Mask_RCNN/mrcnn/model.py line 2191:
       self.keras_model.metrics_tensors.append(loss)
 ```
 
-Masking
+
+Detailer(CNN)
+----------------
+![detailer](https://user-images.githubusercontent.com/44195740/85226797-56fd2e00-b414-11ea-9901-5e99f6a4f088.png)
+
+<h4>Categories</h4>
+
+```ruby
+# Set Categories
+categories = ["원피스", "블라우스", "코트", "롱자켓", "패딩", "티셔츠", "맨투맨", "니트", "자켓", "가디건",
+              "점퍼", "뷔스티", "스웨터", "남방", "스커트", "슬랙스", "린넨팬츠", "데님팬츠"]
+num_cat = len(categories)
+```
+
+<h4>Construct CNN Model</h4>
+
+```ruby
+# Construct CNN Model
+model = Sequential()
+model.add(Conv2D(32, (3, 3), input_shape=train_X.shape[1:], padding='same'))
+model.add(Activation('relu'))
+model.add(MaxPooling2D(pool_size=(2, 2)))
+model.add(Dropout(0.25))
+model.add(Conv2D(64, (3, 3), padding='same'))
+model.add(Activation('relu'))
+model.add(Conv2D(64, (3, 3)))
+model.add(MaxPooling2D(pool_size=(2, 2)))
+model.add(Dropout(0.25))
+model.add(Flatten())
+model.add(Dense(512))
+model.add(Activation('relu'))
+model.add(Dropout(0.5))
+model.add(Dense(num_cat))
+model.add(Activation('softmax'))
+model.compile(loss='binary_crossentropy', optimizer='rmsprop', metrics=['accuracy'])
+```
+
+How to use
 --------------
 If you just want to mask image, Download <a href="https://github.com/ChoiHyungKyu/MaskingClothes">MaskingClothes</a>.
 
@@ -98,7 +140,7 @@ def run(self, IMG_DIR):
     - complete = Whether model detects items well
 ```
 
-<h3>How to use</h3>
+<h3>Example code</h3>
 
 <h4>Example 1: Masking complete sets</h4>
 
@@ -129,3 +171,17 @@ for x in masked_image:
 ```
 
 ![ex2](https://user-images.githubusercontent.com/44195740/82737653-85cca980-9d6d-11ea-9338-a73fa027d621.png)
+
+Evaluation
+------------
+<h4>Mask RCNN(1)</h4>
+
+![1](https://user-images.githubusercontent.com/44195740/85227054-b27beb80-b415-11ea-9e1f-6973d4a1046b.png)
+
+<h4>Mask RCNN(2)</h4>
+
+![2](https://user-images.githubusercontent.com/44195740/85227055-b445af00-b415-11ea-9e0d-cd89a02d5f91.png)
+
+<h4>Detailer(CNN)</h4>
+
+![3](https://user-images.githubusercontent.com/44195740/85227056-b576dc00-b415-11ea-9375-cfdce0b93906.png)
