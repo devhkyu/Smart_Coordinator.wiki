@@ -29,8 +29,8 @@ for idx, cat in enumerate(categories):
         X.append(data)
         Y.append(label)
 ```
-3) Modeling CNN.
-(Activation Function: relu, softmax / Overfit Prevention: dropout)<br>
+3) Modeling CNN
+(Activation Function: relu, softmax / Overfit Prevention: dropout).<br>
 using keras Library<br>
 ```ruby
 from keras.models import Sequential
