@@ -1,6 +1,6 @@
 # Situation Recommendation
 ### Image Preprocessing
-![](https://thumb1.photo.cloud.naver.com/3472428849569028905?type=m3_2&nocache=5542222106)
+![](http://naver.me/5rLEiZ54)
 ### Situation Classification: CNN Model
 
 <hr>
