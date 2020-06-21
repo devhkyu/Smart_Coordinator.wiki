@@ -1,6 +1,6 @@
 # Situation Recommendation
 ### Image Preprocessing
-![](http://naver.me/5rLEiZ54)
+![](file:///C:/Users/sejinLee/Desktop/%EC%A1%B8%EC%9E%913/CNN.png)
 ### Situation Classification: CNN Model
 
 <hr>
