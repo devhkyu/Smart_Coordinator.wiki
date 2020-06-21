@@ -7,10 +7,10 @@
 ![konlpy](https://img.shields.io/badge/Konlpy-0.5.1%2B-green.svg)
 
 If you want to run this code, you should install below ```python modules```.
-```
+```ruby
 pip install tensorflow==1.14.0
 pip install keras==2.2.5
-pip install "numpy<1.17"
+pip install numpy<1.17
 pip install pillow, cv2
 ```
 
