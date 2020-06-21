@@ -1,5 +1,6 @@
 # Server
-This is server part
+Python Flask
+
 <hr>
 
 # Application
