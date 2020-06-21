@@ -11,37 +11,34 @@ Download python at <http://www.python.org/downloads>
 1. Install python flask `pip install flask`
 ![install flask](https://user-images.githubusercontent.com/44634594/85227344-d2acaa00-b417-11ea-8168-ab0f78c9be21.PNG)   
 
-### Sample Code
+## Sample Code
+
+* Receive image from App
 ```
-import flask
-import werkzeug
-from flask import Flask, render_template
-from flask_caching import Cache
-from flask import make_response
-
-app = flask.Flask(__name__)
-app.config["CACHE_TYPE"] = "null"
-
-cache = Cache()
-
-@app.route('/', methods=['GET', 'POST'])
 def handle_request():
     imagefile = flask.request.files['image']
     filename = werkzeug.utils.secure_filename(imagefile.filename)
     print("\nReceived image File name : " + imagefile.filename)
     imagefile.save("static/img/"+ imagefile.filename)
-    return "image return"
-
+    return "image received"
+```   
+* Send image to App
+```
 @app.route('/imgToHtml')
 def image_to_html():
-    return render_template('img.html', image_file="img/androidFlask.jpg")
-    
-
-if __name__ == '__main__':
-    app.run(host="0.0.0.0", port=7001, debug=True)
+    return render_template('img.html',image_file="img/androidFlask.jpg")
 ```   
 
 <hr>
 
 # Application
-This is application part
+This is smart coordinator application.
+
+## Main Layout
+![main layout](https://user-images.githubusercontent.com/44634594/85227894-10f79880-b41b-11ea-8417-0600479d502f.PNG)
+
+## Closet Layout
+![closet layout](https://user-images.githubusercontent.com/44634594/85227897-17861000-b41b-11ea-97af-b83bbe830eae.PNG)
+
+## Calendar / Weather Layout
+![calendar, weather layout](https://user-images.githubusercontent.com/44634594/85227902-1ce35a80-b41b-11ea-8f6e-9d80a6a8ee1b.PNG)
