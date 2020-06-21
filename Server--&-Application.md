@@ -55,3 +55,20 @@ Used [material calendar view](https://github.com/prolificinteractive/material-ca
 * Weather layout   
 Based on the current location, the weather appears every three hours.   
 Used [openWeatherMap API](https://openweathermap.org/api/one-call-api?gclid=Cj0KCQjwirz3BRD_ARIsAImf7LMiCxhiM6RSuod60nLhoSIREYY1B9IiQVmqLGJ76KcMcwyvSoQeOFMaAkM3EALw_wcB)
+
+# License
+```
+Copyright 2020 jungyg1228 (YouJi Jeong)
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+```
