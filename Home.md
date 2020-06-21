@@ -1,8 +1,7 @@
-![](http://thumb2.photo.cloud.naver.com/3472428852856701480?type=m3&setidc=2&filelink=GUdp6eTcJbZlL9H6l/nGkOJQ2x3C4e2COT//b+YpveGDSHMapg3km3wjqgP3cWQC3qWoU1RzY7Zua6t5YOLq+Qk=&authtoken=I1MLhkGOHRM51TQjAw1tcAI=)
-<hr>
+![](https://user-images.githubusercontent.com/44631043/85229609-b44dab00-b425-11ea-90fa-eff1ea4887e9.png)
 
 <h3> Introduction </h3>
 
-
+![](https://user-images.githubusercontent.com/44631043/85229610-b57ed800-b425-11ea-9431-556b2de5c165.PNG)
 
 **SCON(smart coordinator)** will complete your fashion.
