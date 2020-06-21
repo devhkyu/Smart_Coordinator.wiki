@@ -1,5 +1,5 @@
 # Server
-This is how to setting python flask server.
+This is how to set python flask server.
 
 ### Download   
 Download python at <http://www.python.org/downloads> 
