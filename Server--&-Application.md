@@ -2,7 +2,7 @@
 This is how to setting python flask server.
 
 **Download**
-[http://www.python.org/downloads|Download] python.
+Download python at <http://www.python.org/downloads>.
 
 <hr>
 
