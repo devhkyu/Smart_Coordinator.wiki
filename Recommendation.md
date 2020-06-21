@@ -10,10 +10,8 @@
 1) Image Classification using CNN
 2) Labeling images by categories
 `` for idx, cat in enumerate(categories):
-    # labeling
     label = [0 for i in range(num_cat)]
     label[idx] = 1
-    # image directory
     image_dir = lookbook + "/" + cat
     files = glob.glob(image_dir+"/*.jpg")
     print(len(files))
@@ -23,7 +21,6 @@
         img = img.convert("RGB")
         img = img.resize((image_w, image_h))
 
-        # transform to numpy array
         data = np.asarray(img)
         X.append(data)
         Y.append(label)``
