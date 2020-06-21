@@ -19,11 +19,6 @@ pip install "numpy<1.17"
 pip install pillow, cv2
 ```
 
-Mask RCNN(Training)
--------------------
-![maskrcnn](https://user-images.githubusercontent.com/44195740/85226795-54023d80-b414-11ea-9dc9-c21d0414fcf1.png)
-this is training
-
 <h3>Source Files</h3>
 
 <h4><a href="https://www.kaggle.com/c/imaterialist-fashion-2019-FGVC6/data">iMaterialist Fashion 2019 at FGVC6</a></h4>
@@ -57,20 +52,39 @@ You should fix code at Mask_RCNN/mrcnn/model.py line 2191:
       self.keras_model.metrics_tensors = []   # You should add this code
       if name in self.keras_model.metrics_names:
           continue
-      layer = self.keras_model.get_layer(name)
-      self.keras_model.metrics_names.append(name)
-      loss = (
-          tf.reduce_mean(layer.output, keepdims=True)
-          * self.config.LOSS_WEIGHTS.get(name, 1.))
-      self.keras_model.metrics_tensors.append(loss)
+```
+<hr>
+
+Mask RCNN(Training)
+-------------------
+![maskrcnn](https://user-images.githubusercontent.com/44195740/85226795-54023d80-b414-11ea-9dc9-c21d0414fcf1.png)
+
+<h3>Construct Mask RCNN Model</h3>
+
+```ruby
+model.train([train_dataset], [valid_dataset], [learning_rate], [epochs], [layers], [augmentation])
 ```
 
+```ruby
+start = time.time()
+model.train(train_dataset, valid_dataset,
+            learning_rate=LR*2,
+            epochs=EPOCHS[0],
+            layers='heads',
+            augmentation=None)
+
+history = model.keras_model.history.history
+end = time.time()
+print('Duration:', end-start, 'seconds\n')
+```
+
+<hr>
 
 Detailer(CNN)
 ----------------
 ![detailer](https://user-images.githubusercontent.com/44195740/85226797-56fd2e00-b414-11ea-9901-5e99f6a4f088.png)
 
-<h4>Categories</h4>
+<h3>Categories</h3>
 
 ```ruby
 # Set Categories
@@ -79,7 +93,7 @@ categories = ["원피스", "블라우스", "코트", "롱자켓", "패딩", "티
 num_cat = len(categories)
 ```
 
-<h4>Construct CNN Model</h4>
+<h3>Construct CNN Model</h3>
 
 ```ruby
 # Construct CNN Model
@@ -102,9 +116,11 @@ model.add(Activation('softmax'))
 model.compile(loss='binary_crossentropy', optimizer='rmsprop', metrics=['accuracy'])
 ```
 
+<hr>
+
 How to use
 --------------
-If you just want to mask image, Download <a href="https://github.com/ChoiHyungKyu/MaskingClothes">MaskingClothes</a>.
+If you just want to mask image, import <a href="https://github.com/ChoiHyungKyu/MaskingClothes">MaskingClothes</a>.
 
 
 <h3>Source Files</h3>
@@ -172,16 +188,18 @@ for x in masked_image:
 
 ![ex2](https://user-images.githubusercontent.com/44195740/82737653-85cca980-9d6d-11ea-9338-a73fa027d621.png)
 
+<hr>
+
 Evaluation
 ------------
-<h4>Mask RCNN(1)</h4>
+<h3>Mask RCNN(1)</h3>
 
 ![1](https://user-images.githubusercontent.com/44195740/85227054-b27beb80-b415-11ea-9e1f-6973d4a1046b.png)
 
-<h4>Mask RCNN(2)</h4>
+<h3>Mask RCNN(2)</h3>
 
 ![2](https://user-images.githubusercontent.com/44195740/85227055-b445af00-b415-11ea-9e0d-cd89a02d5f91.png)
 
-<h4>Detailer(CNN)</h4>
+<h3>Detailer(CNN)</h3>
 
 ![3](https://user-images.githubusercontent.com/44195740/85227056-b576dc00-b415-11ea-9375-cfdce0b93906.png)
