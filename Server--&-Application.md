@@ -14,7 +14,7 @@ Download python at <http://www.python.org/downloads>
 ## Sample Code
 
 * Receive image from App
-```
+```ruby
 def handle_request():
     imagefile = flask.request.files['image']
     filename = werkzeug.utils.secure_filename(imagefile.filename)
@@ -23,7 +23,7 @@ def handle_request():
     return "image received"
 ```   
 * Send image to App
-```
+```ruby
 @app.route('/imgToHtml')
 def image_to_html():
     return render_template('img.html',image_file="img/androidFlask.jpg")
