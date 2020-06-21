@@ -48,4 +48,3 @@ You should fix code at Mask_RCNN/mrcnn/model.py line 2191:
       if name in self.keras_model.metrics_names:
           continue
 ```
-<hr>
