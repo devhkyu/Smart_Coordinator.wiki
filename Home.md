@@ -1,6 +1,6 @@
 # Presentation
 
-[presentation youtube link](https://www.youtube.com/watch?v=x0-1rZlnX_4&feature=youtu.be)
+[Youtube link](https://www.youtube.com/watch?v=x0-1rZlnX_4&feature=youtu.be)
 
 <hr>
 
