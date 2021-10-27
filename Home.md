@@ -1,9 +1,3 @@
-# Presentation
-
-[![presentation link](https://user-images.githubusercontent.com/44631043/85944509-3122dc80-b972-11ea-8305-6c0951534d28.PNG)](https://www.youtube.com/watch?v=x0-1rZlnX_4&feature=youtu.be)
-
-<hr>
-
 ![](https://user-images.githubusercontent.com/44631043/85229609-b44dab00-b425-11ea-90fa-eff1ea4887e9.png)
 
 <hr>
