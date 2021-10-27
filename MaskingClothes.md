@@ -32,7 +32,6 @@ print('Duration:', end-start, 'seconds\n')
 
 Detailer(CNN)
 ----------------
-![detailer](https://user-images.githubusercontent.com/44195740/85226797-56fd2e00-b414-11ea-9901-5e99f6a4f088.png)
 
 <h3>Categories</h3>
 
@@ -123,7 +122,6 @@ for x in range(1, 20):
             masked_image[y].save(directory)
 ```
 
-![ex1](https://user-images.githubusercontent.com/44195740/82737650-7cdbd800-9d6d-11ea-935c-f0a10b9737c6.png)
 
 <h4>Example 2: Displaying masked images</h4>
 
@@ -136,7 +134,6 @@ for x in masked_image:
     x.show()
 ```
 
-![ex2](https://user-images.githubusercontent.com/44195740/82737653-85cca980-9d6d-11ea-9338-a73fa027d621.png)
 
 <hr>
 
@@ -147,8 +144,6 @@ Evaluation
 We manually evaluated this model. So we should make a rule.
 - Rule 1. When it classified an item as wrong, ```FALSE```
 - Rule 2. When it masked item below 50%, ```FALSE```
-
-![1](https://user-images.githubusercontent.com/44195740/85227054-b27beb80-b415-11ea-9e1f-6973d4a1046b.png)
 
 <h3>Mask RCNN(2)</h3>
 
@@ -171,10 +166,7 @@ We checked whether image has both upper and lower or whole.
         url_data.append(url)
 ```
 
-![2](https://user-images.githubusercontent.com/44195740/85227055-b445af00-b415-11ea-9e0d-cd89a02d5f91.png)
 
 <h3>Detailer(CNN)</h3>
 
 Using <a href="https://www.pexels.com/ko-kr/search/fashion/">PEXELS</a> images, we evaluated detailer.
-
-![3](https://user-images.githubusercontent.com/44195740/85227056-b576dc00-b415-11ea-9375-cfdce0b93906.png)
